@@ -29,10 +29,10 @@
 FUNCTIONS | method 1|  method 2 |method 3| method 4
 -----|-----|-----|-----|-----
 |1. holding objects | mechanical claw | suction claw | magnet | hook
-|2. movement |robot | car | motors |
+|2. movement |robot | car | motors |tank
 |3. control | bluetooth | wifi | gesture control |remote control
 |4. indication | buzzer |lights |screen |speaker
-|5. detection | ultrasonic sensor | IR sensor|
+|5. detection | ultrasonic sensor | IR sensor|photoelectric sensor
 |6. dispensing| conveyor belt |slide |bend pipe |
 
 
