@@ -1,5 +1,4 @@
-Welcome to the Repo-15 wiki!
-# Gathering pertinent information
+
 ## Need statement :-A new shopping mall which has opened in hubballi is interested to have an innovative interactive game in their gaming center. Though claw machine was mentioned by the client as an example, he is not very keen on the gaming machine   
    
 
