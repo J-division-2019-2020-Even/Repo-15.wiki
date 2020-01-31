@@ -10,6 +10,7 @@ The pick big gaming machine is a machine which can be played by one user .It can
 
 
 
+
         The track board size is 1 sqmeter .it is rectangle in shape .It consist of the path 
 of the moving remote car and the objects are kept in the 3 small containers which  connected 
 to an actuator ,it rotates with a low speed so that the probablity of picking the objects
