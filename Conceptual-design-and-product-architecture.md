@@ -1,0 +1,38 @@
+## 2.1 Establishing Functions
+|SI no.| Functions|
+|------|-------|
+|1.| it should provide the user with rewards 
+|2.| should indicate the start of the game 
+|3.|should indicate the end of the game 
+|4.|should count the no of attempts 
+|5.|user should be able to control it through his/her phone
+|6.|should be able to hold the objects 
+|7.|the claw is to be moved using an automatic car 
+|8.|should display time 
+|9.| it should dispense the objects 
+
+## 2.2 Function tree 
+![](https://github.com/aishwarya161001/problem-defination/blob/master/function_tree.jpeg)
+
+## 2.3 Function clustering 
+![](https://github.com/aishwarya161001/problem-defination/blob/master/Screenshot%20(8).png)
+
+### 2.3.1 subsystems identified 
+      1. holding objects 
+      2. dispensing objects 
+      3. movement 
+      4. indicating start end
+      5. detecting number of attempts
+
+## 2.4 Morphological chart 
+
+FUNCTIONS | method 1|  method 2 |method 3| method 4
+-----|-----|-----|-----|-----
+|1. holding objects | mechanical claw | suction claw | magnet | hook
+|2. movement |robot | car | motors |
+|3. control | bluetooth | wifi | gesture control |remote control
+|4. indication | buzzer |lights |screen |speaker
+|5. detection | ultrasonic sensor | IR sensor|
+|6. dispensing| conveyor belt |slide |bend pipe |
+
+
