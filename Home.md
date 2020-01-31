@@ -3,11 +3,14 @@ Welcome to the Repo-15 wiki!
 ## Need statement :-A new shopping mall which has opened in hubballi is interested to have an innovative interactive game in their gaming center. Though claw machine was mentioned by the client as an example, he is not very keen on the gaming machine   
    
 
-***  Design 
+# Design 
 ### Introduction
 The pick big gaming machine is a machine which can be played by one user .It can be placed on table .
 
-***Track board :-
+# Track board :
+
+
+
         The track board size is 1 sqmeter .it is rectangle in shape .It consist of the path 
 of the moving remote car and the objects are kept in the 3 small containers which  connected 
 to an actuator ,it rotates with a low speed so that the probablity of picking the objects
@@ -15,8 +18,12 @@ to an actuator ,it rotates with a low speed so that the probablity of picking th
  the start and end of the game it has a dispenser which helps to receive the objects which 
 the have collected in the gaming as their price.
 
-** Crane car :-
-             The game is all about ot control the car using  using the remote and pick the objects  which are kept in the container .the car also consist of the machinacal claw which is used to pick ,hold,and dispanse the object .it runs on the trak which is made built in the track board 
+Crane car :
+
+          
+   The game is all about ot control the car using  using the remote and pick the objects
+  which are kept in the container .the car also consist of the machinacal claw which is used to pick
+ ,hold,and dispanse the object .it runs on the trak which is made built in the track board 
 
 ### information source searched.
 
