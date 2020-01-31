@@ -87,6 +87,7 @@ link address:- https://youtu.be/uqXUjlle394
 
 
 ## Components and sub-components required
+![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/MEGA-2560-R3-ATMEGA2560-16AU-CH340-1.jpg)
 
 Arduino mega 2560
 The Arduino Mega 2560 is a micro-controller board based on the ATmega2560. It has 54 digital input/output pins (of which 15 can be used as PWM outputs), 16 analog inputs, 4 UARTs (hardware serial ports), a 16 MHz crystal oscillator, a USB connection, a power jack, an ICSP header, and a reset button. It contains everything needed to support the micro-controller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started.
