@@ -1,6 +1,9 @@
 Welcome to the Repo-15 wiki!
 # Gathering pertinent information
 ## Need statement
+   Develope a need statement for up coming mall in hubli
+
+  Design 
 ### Introduction
 The pick big gaming machine is a machine which can be played by one user .It can be placed on table .
 
@@ -60,6 +63,7 @@ address:- https://youtu.be/rejZmqRrKMc
 This type of the claw we r going to use in the gaming machine 
 link address:- https://youtu.be/uqXUjlle394
 
+![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/Traxxas_rustler.triddle.jpg)
  ## 5)Remote controlling car
  
 
