@@ -54,6 +54,7 @@ Holes.
 and the video link is
 address:- https://youtu.be/rejZmqRrKMc
 
+![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(4).png)
 ## 4)Design for the claw 
  
 This type of the claw we r going to use in the gaming machine 
