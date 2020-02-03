@@ -35,4 +35,8 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 |5. detection | ultrasonic sensor | IR sensor|photoelectric sensor
 |6. dispensing| conveyor belt |slide |bend pipe |
 
+## 2.5 concept generation
+## 2.5.1 concept 1
+
+
 
