@@ -9,7 +9,7 @@ An upcoming mall needs a game machine, develop a game machine following the give
   should the machine be fixed or portable?|portable |objective
   what are the feature you want it to have ?|* it should be fun * it should attract people|objective
   how long should it work for?| 3 hours atleast |constraint 
-  will it be kept indoor or outdoor?| indoor|
+  will it be kept indoor or outdoor?| indoor|  objective |
   what is the budget ?| not more than 3000|constraint
   who will be using it?|kids above the age of 7|constraint 
   should it give rewards or points | rewards |function
