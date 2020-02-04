@@ -115,11 +115,10 @@ A microcontroller or stepper motor controller can be used to activate the drive 
 |-----|-------------------|------------------------|----------|
 |1|	Aurdino mega |	Programming the given task that is to be performed|	https://www.arduino.cc/en/Guide/ArduinoMega2560|
 |2|	stepper motor|	Movement of the robotic arm with precise angular movements|	https://learn.adafruit.com/all-about-stepper-motors/what-is-a-stepper-motor|
-|3|	Electromagnets|	Scan the coins or tokens and identify them|	https://en.wikipedia.org/wiki/Electromagnet|
-|4|	DC motor|    helps in movement of the car |	https://en.wikipedia.org/wiki/DC_motor|
-|5|	Motion sensors|	Move the robotic arm to specific area|	https://www.safewise.com/resources/motion-sensor-guide/|
-|6|	Containers|	helps in storing the price components |	https://en.wikipedia.org/wiki/Container|
-|7|	Connecting cables|	Make the necessary connection between components|	https://buddymantra.in/connecting-wires/|
+|3|	DC motor|    helps in movement of the car |	https://en.wikipedia.org/wiki/DC_motor |
+|4|	Motion sensors|	Move the robotic arm to specific area|	https://www.safewise.com/resources/motion-sensor-guide/ |
+|5|	Containers|	helps in storing the price components |	https://en.wikipedia.org/wiki/Container |
+|6|	Connecting cables|	Make the necessary connection between components |	https://buddymantra.in/connecting-wires/|
 
 
 REFERENCES:
