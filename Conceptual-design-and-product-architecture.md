@@ -64,20 +64,33 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 |---------|----------|---------|----------|---------|
 |user-friendly| +|-|datum|--|
 |portable|0|0|datum|0|
-|fun|++|0|datum|-|
-|attractive|+|0|datum|-|
-|+ score|34|0|0|0|
-|- score|0|-6|0|-30|
-|total|34|-6|0|-30|
+|fun|++|+|datum|-|
+|attractive|+|++|datum|0|
+|+ score|34|26|0|0|
+|- score|0|-6|0|-22|
+|total|34|20|0|-22|
 
 ## Justification
 
 |design idea no|objective|score| justification|
-|----|----------------|---------------|----------------|
+|---------------------|----------------------|--------------------|-------------------|
 |1|user-friendly|+|as it is phone controlled it is easy to use|
-||portable|0|-|
+||portable|0|it is almost the same weight as datum|
 ||fun|++|the rotating chocolate container adds an element of fun |
 ||attractive|+|the design of the car and digital screen makes the game attractive|
+|2|user friendly|-|it uses magnets hence the chance of picking up objects is considerably reduced|
+||portable |-|the rough and long track adds to the weight of the machine|
+||fun|+|the track has inclination hence it is comparitively fun|
+||attractive|++|the tank instead of ordinary car makes it more attractive|
+|3|user friendly|datum|-|
+||portable |datum|-|
+||fun|datum|-|
+||attractive|datum|-|
+|4|user friendly|--|the hook makes it very hard to use|
+||portable |0|it is light weighted|
+||fun|-|there is a straight path with short length the objects are kept in stationary containers hence there is no fun element|
+||attractive|0|it is similar to concept 3 with no extra lights|
+
 
 ## The concept selected is 
 1)![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/IMG_20200204_090006.jpg)
