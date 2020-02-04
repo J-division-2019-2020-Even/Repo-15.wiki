@@ -34,7 +34,7 @@ An upcoming mall needs a game machine, develop a game machine following the give
 |2.| machine should be attractive
 |3.| machine should be user-friendly 
 |4.|it should be fun
-|5.|it should be automatic
+|5.|it should be user controlled 
 
  _**Problem definition version 1.1**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly.
 
