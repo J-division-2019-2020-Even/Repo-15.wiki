@@ -49,5 +49,27 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/car%203.jpg)
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/board%203.jpg)
 
+## Weightage
+
+|objective|weightage|
+|-----|------|
+|portable|5
+|attractive|8
+|fun|10
+|user-friendly|6
+
+## PUGH chart
+
+|objectives| concept 1|concept 2 |concept 3|concept 4|
+|---------|----------|---------|----------|---------|
+|user-friendly| +|-|datum|--|
+|portable|0|0|datum|0|
+|fun|++|0|datum|-|
+|attractive|+|0|datum|-|
+|+ score|34|0|0|0|
+|- score|0|-6|0|-30|
+|total|34|-6|0|-30|
+
+
 ## The concept selected is 
 1)![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/IMG_20200204_090006.jpg)
