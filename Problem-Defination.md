@@ -52,14 +52,12 @@ An upcoming mall needs a game machine, develop a game machine following the give
 # 1.5 Establish Functions  
 |SI no.| Functions|
 |------|-------|
-|1.| it should provide the user with rewards 
-|2.| should indicate the start of the game 
-|3.|should indicate the end of the game 
-|4.|should count the no of attempts 
-|5.|user should be able to control it through his/her phone
-|6.|should be able to hold the objects 
-|7.|the claw is to be moved using an automatic car 
-|8.|should display time 
-|9.| it should dispense the objects 
+|1.| should indicate the start of the game 
+|2.|should indicate the end of the game 
+|3.|should count the no of attempts 
+|4.|user should be able to control it through his/her phone
+|5.|should be able to hold the objects 
+|6.|the claw is to be moved using an automatic car 
+|7.| it should dispense the objects 
 
  _**Problem definition version 1.3**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly. Machine must not exceed a volume of 1 cubic meter ,should work for 3 hours continuously ,overall cost shouldn't exceed 3000 and children around the age of 7 should also be able to use it.Machine should indicate start and end of the game , should end the game after the specified no of attempts the claw should be able to hold and drop the objects.
