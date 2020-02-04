@@ -41,6 +41,6 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/IMG_20200131_112206.jpg)
 
 ## 2.5.2 concept 2
-
+![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/IMG-20200203-WA0013.jpg)
 
 
