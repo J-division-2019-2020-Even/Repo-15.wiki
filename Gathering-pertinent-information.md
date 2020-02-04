@@ -31,9 +31,9 @@ Crane car :
    
 ## 1) claw crane machine
 A claw crane is a type of arcade game machine known as merchandiser commonly found in mall.Gameplay.
- A claw vending machine consists of prizes, usually plush toys or alternatives such as jewelry, capsuled toys, hats, balls, dolls, shirts, candy and devices. ... If the player is successful, then the prize the claw is holding is dropped into the opening and dispensed through a chute into a hatch for collection.
+ A claw vending machine consists of prizes, usually plush toys or alternatives such as jewelry, capsuled toys, hats, balls, dolls, shirts, candy and devices. ... If the player is successful, then the prize the claw is holding is dropped into the opening and dispensed through a chute into a hatch for collection. [1]
 
-link addres:- https://en.wikipedia.org/wiki/Claw_crane
+
 
 **COMPONENTS USED:-
    A claw crane consists of many parts, but the basic components are a printed circuit board (PCB), power supply, currency detector, credit/timer display, joystick, wiring harness, bridge assembly, and claw. The claw has two or more fingers, although most claws have three.
@@ -44,9 +44,9 @@ It is the main part of the machine which is used to pick the objects from the ma
 
 ![](https://github.com/pramodkamble07/gaming-machine/blob/master/maxresdefault.jpg)
  ## 2) PIN BALL GAME 
- Pinball is a type of arcade game, in which points are scored by a player manipulating one or more metallic balls on a play field inside a glass-covered cabinet called a pinball machine. ... A drain is situated at the bottom of the play field, partially protected by player-controlled paddles called flippers.
+ Pinball is a type of arcade game, in which points are scored by a player manipulating one or more metallic balls on a play field inside a glass-covered cabinet called a pinball machine. ... A drain is situated at the bottom of the play field, partially protected by player-controlled paddles called flippers. [2]
 
-link address :-https://en.wikipedia.org/wiki/Pinball
+
 
 **components :-
 Plunger. This spring-loaded rod is used to introduce the ball into the playfield. ...
@@ -62,19 +62,19 @@ Holes.
 ![](https://github.com/pramodkamble07/gaming-machine/blob/master/Screenshot%20(3).png)
 ## 3)It is a Gesture controlling car 
 and the video link is
-address:- https://youtu.be/rejZmqRrKMc
+[3]
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/Screenshot%20(4).png)
 ## 4)Design for the claw 
  
 This type of the claw we r going to use in the gaming machine 
-link address:- https://youtu.be/uqXUjlle394
+link address:-[4]
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/Traxxas_rustler.triddle.jpg)
  ## 5)Remote controlling car
  
 
- video link address:- https://youtu.be/0TsB6fZFcIo
+ video link address:- [5]
 
 
 
@@ -124,9 +124,19 @@ A microcontroller or stepper motor controller can be used to activate the drive 
 REFERENCES:
 
 
-[1] https://www.youtube.com/watch?v=vyLI3OA0-J4
+[1] https://en.wikipedia.org/wiki/Claw_crane 
 
-[2] https://www.instructables.com/id/ROBOTIC-ARM-Arduino-Controlled/
+[2] https://en.wikipedia.org/wiki/Pinball
+
+[3] https://youtu.be/rejZmqRrKMc
+
+[4] https://youtu.be/uqXUjlle394
+
+[5]  https://youtu.be/0TsB6fZFcIo
+
+[6] https://www.youtube.com/watch?v=vyLI3OA0-J4
+
+[7] https://www.instructables.com/id/ROBOTIC-ARM-Arduino-Controlled/
 
 
 
