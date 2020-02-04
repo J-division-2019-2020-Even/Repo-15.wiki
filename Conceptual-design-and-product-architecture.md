@@ -76,7 +76,7 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 |----|----------------|---------------|----------------|
 |1|user-friendly|+|as it is phone controlled it is easy to use|
 ||portable|0|-|
-||fun|++|the rotating chocolate container aads an element of fun |
+||fun|++|the rotating chocolate container adds an element of fun |
 ||attractive|+|the design of the car and digital screen makes the game attractive|
 
 ## The concept selected is 
