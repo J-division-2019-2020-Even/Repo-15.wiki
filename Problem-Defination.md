@@ -35,7 +35,7 @@ An upcoming mall needs a game machine, develop a game machine following the give
 |3.| machine should be user-friendly 
 |4.|it should be fun
 
- _**Problem definition version 1.1**_: Design an automatic game machine ,which is fun and should attract people,it should also be portable and user-friendly.
+ _**Problem definition version 1.1**_: Design a game machine ,which is fun and should attract people,it should also be portable and user-friendly.
 
 # 1.4 Identify constraints 
 |SI no.| Constraints|
