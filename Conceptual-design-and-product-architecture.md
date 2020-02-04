@@ -70,6 +70,14 @@ FUNCTIONS | method 1|  method 2 |method 3| method 4
 |- score|0|-6|0|-30|
 |total|34|-6|0|-30|
 
+## Justification
+
+|design idea no|objective|score| justification|
+|----|----------------|---------------|----------------|
+|1|user-friendly|+|as it is phone controlled it is easy to use|
+||portable|0|-|
+||fun|++|the rotating chocolate container aads an element of fun |
+||attractive|+|the design of the car and digital screen makes the game attractive|
 
 ## The concept selected is 
 1)![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/IMG_20200204_090006.jpg)
