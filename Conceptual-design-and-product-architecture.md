@@ -7,7 +7,7 @@
 |4.|should count the no of attempts 
 |5.|user should be able to control it through his/her phone
 |6.|should be able to hold the objects 
-|7.|the claw is to be moved using an automatic car 
+|7.|the claw is to be moved using an semi-automatic car 
 |8.|should display time 
 |9.| it should dispense the objects 
 
