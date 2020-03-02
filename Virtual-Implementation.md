@@ -23,3 +23,12 @@
 
 # Board
 ### Bill of materials:
+SL.NO|PART NAME| MATERIALS WITH WHICH THE PART IS MADE | SPECIFICATION |QUANTITY | FABRICATION PROCESS |
+-----|---------|---------------------------------------|---------------|----------|---------------------|
+1|TRACK BOARD |FOAM SHEET | _|2| MANUAL CUTTING |
+2|CONTAINER | ACRYLIC SHEET | _ | 3 | MANUAL PLUS LASER |
+3|SCREWS | METALS | 5CM AND 2 CM | 10 + 12 | _ |
+4| STEPPER MOTOR | _ | _ |1 | _ |
+5 | TIMER | _| _ | 2| _|
+6 | DISPENSER | ACRYLIC SHEET | _| 1 | MANUAL |
+ 
