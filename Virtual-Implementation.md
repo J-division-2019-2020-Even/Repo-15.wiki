@@ -1,6 +1,8 @@
 # Claw
 ### Circuit
 ![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/car.png)
+### flow chart
+![](https://github.com/J-division-2019-2020-Even/Repo-15/blob/master/flowchart-claw.png)
 ### Bill of materials:
 |SI No.|Part Name|Material with which the part is made|specifications|Quantity|Fabrication Process|
 |------|---------|-------------|---------|-------|-----------|
